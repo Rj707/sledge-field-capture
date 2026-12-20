@@ -1,0 +1,6 @@
+node_modules/
+.expo/
+dist/
+*.log
+.DS_Store
+EMAIL_DRAFT_TO_DAVIS.md

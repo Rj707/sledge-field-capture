@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Sledge Field Capture",
+    "slug": "sledge-field-capture",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "sledgefieldcapture",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Pick a photo to capture offline."
+      }
+    },
+    "android": {
+      "package": "com.saad.sledgefieldcapture"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Pick a photo to capture offline."
+        }
+      ]
+    ]
+  }
+}
